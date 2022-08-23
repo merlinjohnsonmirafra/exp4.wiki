@@ -6,7 +6,7 @@
 
 ## **Unpacked Structure**  
  
-Unpacked structure is the default structure syntax. The unpacked structure declared using 'struct' keyword. The  different variables holds different data inside the structure known as members of the structure. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
+Unpacked structure is the default structure syntax. The unpacked structure declared using 'struct' keyword. The  different variables holds different data inside the structure known as members of the structure. Here members were treated as independent variables. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
 
 Assignments To Struct Members:
 
@@ -16,8 +16,18 @@ structure name = '{..,....,..};
 
 struct{  
 list of  different types of variables with sizes  
-} structure_name;    
+} structure name;    
 
-## ****Example:****
+### **Example:**  
 
-## **Packed structure**
+
+### **Output**  
+
+
+
+## **Packed structure**  
+ 
+Packed structure can explicitly done using packed keyword. It stores all members of structures in the form of contiguous form in a specified order.
+The datatypes used for packed structures are bit ,logic ,reg. Also we can use vectors ad datatypes such as byte,int .  
+
+Note: Structure cannot be packed if it cannot be represented as a vector.   
