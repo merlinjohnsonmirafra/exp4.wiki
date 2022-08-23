@@ -8,7 +8,7 @@
  
 Unpacked structure is the default structure syntax. The different variables holds different data inside the structure known as members of the structure. Structure members were treated as independent variables. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
 
-####Assignments To Struct Members:
+#### Assignments To Struct Members:
 
 structure name = '{..,....,..}; 
 
