@@ -6,12 +6,18 @@
 
 ## **Unpacked Structure**  
  
-Unpacked structure is the default structure syntax. The unpacked structure declared using 'struct' keyword. The  different variables holds different data inside the structure known as members of the structure. when we want to assign values to  the members of structure, then use 'structure name. variable'.   
+Unpacked structure is the default structure syntax. The unpacked structure declared using 'struct' keyword. The  different variables holds different data inside the structure known as members of the structure. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
 
-##**syntax:**   
+Assignments To Struct Members:
+
+structure name = '{..,....,..}; 
+
+##****syntax: ****
 
 struct{  
 list of  different types of variables with sizes  
-} structure_name;  
+} structure_name;    
 
-##
+##****Example:****
+
+## **Packed structure**
