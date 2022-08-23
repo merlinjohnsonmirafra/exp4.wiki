@@ -14,7 +14,7 @@ Unpacked structure is the default structure syntax.
 ##**syntax:**   
 
 struct{
-<list of  different types of variables with sizes>
+list of  different types of variables with sizes
 } structure_name;  
 
 ##
