@@ -12,12 +12,12 @@ Assignments To Struct Members:
 
 structure name = '{..,....,..}; 
 
-##****syntax: ****
+## ****syntax: ****
 
 struct{  
 list of  different types of variables with sizes  
 } structure_name;    
 
-##****Example:****
+## ****Example:****
 
 ## **Packed structure**
