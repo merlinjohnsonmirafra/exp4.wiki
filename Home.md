@@ -10,9 +10,15 @@ Unpacked structure is the default structure syntax. The different variables hold
 
 #### Assignments To Struct Members:
 
-structure name = '{..,....,..}; 
+structure name = '{value1, value2, value3};   
 
-### **syntax:**
+#### Alternate Method to assign values:  
+ 
+ structure name = '{variable1 : value1 , variable2 : value2 , variable 3 : value3};  
+This method gives initialization done in one step. The variable and value can be separated by a colon '.' .
+
+
+### **Syntax:**
 
 struct{  
 list of  different types of variables with sizes  
@@ -32,7 +38,7 @@ The datatypes used for packed structures are bit ,logic ,reg. Also we can use ve
 
 Note: Structure cannot be packed if it cannot be represented as a vector.     
 
-### **syntax**  
+### **Syntax**  
 
 struct packed{  
 list of  different types of variables with sizes  
