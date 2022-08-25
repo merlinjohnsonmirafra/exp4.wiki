@@ -28,13 +28,12 @@ This method gives initialization done in one step. The variable and value can be
       `} structure name;`    
 
 ### **Example:**    
-
-//Declaration of structure members  
+ 
 `struct{` 
        `string name;`   
        `int salary;`  
        `byte id;`  
-       `} employee;`    //structure name
+       `} employee;`    
 
 
 
@@ -62,13 +61,13 @@ Note: Structure cannot be packed if it cannot be represented as a vector.
 `list of  different types of variables with sizes`  
 `} structure name;`   
 
-### **Example**    
-//Declaration of structure members  
+### **Example**     
+
 `typedef struct packed{`  
 `byte id;`  
 `bit[7:0]experience;`   
 `logic[15:0]salary;`  
-`}employee_details;` //structure_name
+`}employee_ details;` 
 
 ### **Output**     
 
