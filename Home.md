@@ -23,18 +23,18 @@ This method gives initialization done in one step. The variable and value can be
 
 ### **Syntax:**
 
-`struct{    
-list of  different types of variables with sizes      
-} structure name;`    
+`struct{`    
+        `list of  different types of variables with sizes`      
+      `} structure name;`    
 
 ### **Example:**    
 
 //Declaration of structure members  
-`struct{  
-       string name;  
-       int salary;  
-       byte id;  
-       } employee;`    //structure name
+`struct{` 
+       `string name;`   
+       `int salary;`  
+       `byte id;`  
+       `} employee;`    //structure name
 
 
 
@@ -58,16 +58,16 @@ Note: Structure cannot be packed if it cannot be represented as a vector.
 
 ### **Syntax**  
 
-typedef struct packed{  
-list of  different types of variables with sizes  
-} structure name;    
+`typedef struct packed{`  
+`list of  different types of variables with sizes`  
+`} structure name;`   
 
 ### **Example**    
 
-typedef struct packed{  
-byte id;  
-bit[7:0]experience;   
-logic[15:0]salary;
+`typedef struct packed{`  
+`byte id;`  
+`bit[7:0]experience;`   
+`logic[15:0]salary;`
 
 ### **Output**     
 
