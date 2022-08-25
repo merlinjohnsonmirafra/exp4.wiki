@@ -52,7 +52,7 @@ The above output illustrates that the unpacked structure contains the different 
 ## **Packed structure**  
  
 Packed structure can explicitly done using packed keyword. It stores all members of structures in the form of contiguous form in a specified order.
-The datatypes used for packed structures are bit ,logic ,reg. Also we can use vectors ad datatypes such as byte,int .  
+In RTL code, a packed structure is treated as a single vector and each data type in the structure is represented as a bit field. The whole structure is packed together in memory without gaps. Only packed data types like bit , logic  and integer data types are also  allowed to use  in a packed structure.
 
 Note: Structure cannot be packed if it cannot be represented as a vector.     
 
@@ -77,5 +77,5 @@ The below output shows that output of packed structure
 
                                             Fig 3: Packed structure  
 
-The above output illustrates the output of packed structure. It contains the different datatypes like bit , logic . Here we cannot  use string dataype inside the packed structure. It will show compile error. 
+The above output illustrates the output of packed structure. It contains the different datatypes like bit , logic . We can assign values and  display as output. Here we cannot  use string dataype inside the packed structure because string cannot be treated as single vector. It will show compile error. 
 
