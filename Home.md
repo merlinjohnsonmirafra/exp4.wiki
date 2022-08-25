@@ -23,8 +23,8 @@ This method gives initialization done in one step. The variable and value can be
 
 ### **Syntax:**
 
-`struct{  
-list of  different types of variables with sizes  
+`struct{    
+list of  different types of variables with sizes    
 } structure name;`    
 
 ### **Example:**    
@@ -38,7 +38,10 @@ list of  different types of variables with sizes
 
 
 
-### **Output**  
+### **Output**    
+
+![s1](https://user-images.githubusercontent.com/110484152/186596674-18bb7ee5-7000-4f59-aa2b-8909b0c94c66.png)
+
 
 
 
@@ -58,7 +61,9 @@ list of  different types of variables with sizes
 ### **Example**  
 
 
-### **Output**  
+### **Output**    
+
+![ps1](https://user-images.githubusercontent.com/110484152/186596534-8471a1dd-bdf0-401f-bfc7-2ecedd59157a.png)
 
 
 
