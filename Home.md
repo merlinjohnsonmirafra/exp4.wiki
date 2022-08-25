@@ -27,7 +27,15 @@ struct{
 list of  different types of variables with sizes  
 } structure name;    
 
-### **Example:**  
+### **Example:**    
+
+//Declaration of structure members
+`struct{  
+       string name;  
+       int salary;  
+       byte id;  
+       } employee;`  //structure name
+
 
 
 ### **Output**  
