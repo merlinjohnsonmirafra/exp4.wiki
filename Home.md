@@ -9,7 +9,7 @@ The below figure shows different types of structures in System Verilog.
 
 ## **Unpacked Structure**  
  
-Unpacked structure is the default structure syntax. The different variables holds different data inside the structure known as members of the structure. Structure members were treated as independent variables. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
+Unpacked structure is the default structure syntax and is same as normal structure. The different variables holds different data inside the structure known as members of the structure. Structure members were treated as independent variables. when we want to assign values to  the members of structure, then use 'structure name. variable'.    
 
 #### Assignments To Struct Members:
 
@@ -24,7 +24,7 @@ This method gives initialization done in one step. The variable and value can be
 ### **Syntax:**
 
 `struct{    
-list of  different types of variables with sizes    
+list of  different types of variables with sizes      
 } structure name;`    
 
 ### **Example:**    
@@ -38,10 +38,14 @@ list of  different types of variables with sizes
 
 
 
-### **Output**    
-
+### **Output**   
+   
+The below output shows the unpacked structure.
 ![s1](https://user-images.githubusercontent.com/110484152/186596674-18bb7ee5-7000-4f59-aa2b-8909b0c94c66.png)
 
+                                                      Fig 2: Unpacked structure  
+
+The above output illustrates that the unpacked structure contains the different datatypes like string, int, byte etc. The string must be initialised within double quotes only. The variables like int , byte can be assign the value itself
 
 
 
@@ -54,16 +58,23 @@ Note: Structure cannot be packed if it cannot be represented as a vector.
 
 ### **Syntax**  
 
-struct packed{  
+typedef struct packed{  
 list of  different types of variables with sizes  
 } structure name;    
 
-### **Example**  
+### **Example**    
 
+typedef struct packed{  
+byte id;  
+bit[7:0]experience;   
+logic[15:0]salary;
 
-### **Output**    
+### **Output**     
 
-![ps1](https://user-images.githubusercontent.com/110484152/186596534-8471a1dd-bdf0-401f-bfc7-2ecedd59157a.png)
+The below output shows that output of packed structure  
+![ps1](https://user-images.githubusercontent.com/110484152/186596534-8471a1dd-bdf0-401f-bfc7-2ecedd59157a.png)  
 
+                                            Fig 3: Packed structure  
 
+The above output illustrates the output of packed structure. It contains the different datatypes like bit , logic . Here we cannot  use string dataype inside the packed structure. It will show compile error. 
 
