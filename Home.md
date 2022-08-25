@@ -23,18 +23,18 @@ This method gives initialization done in one step. The variable and value can be
 
 ### **Syntax:**
 
-struct{  
+`struct{  
 list of  different types of variables with sizes  
-} structure name;    
+} structure name;`    
 
 ### **Example:**    
 
-//Declaration of structure members
+//Declaration of structure members  
 `struct{  
        string name;  
        int salary;  
        byte id;  
-       } employee;`  //structure name
+       } employee;`    //structure name
 
 
 
