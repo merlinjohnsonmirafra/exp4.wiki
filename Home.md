@@ -63,11 +63,12 @@ Note: Structure cannot be packed if it cannot be represented as a vector.
 `} structure name;`   
 
 ### **Example**    
-
+//Declaration of structure members  
 `typedef struct packed{`  
 `byte id;`  
 `bit[7:0]experience;`   
-`logic[15:0]salary;`
+`logic[15:0]salary;`  
+`}employee_details;` //structure_name
 
 ### **Output**     
 
