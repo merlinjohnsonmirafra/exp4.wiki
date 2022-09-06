@@ -60,9 +60,9 @@ Advantages of Clocking Block
 
 sr. no. |**structure**|**Union**|  
 |:--|:---------------------- | :-------------| 
-|1.|   |   |      
-|2.|   |   |   
-|3.|    |   |  
+|1.|Clocking block prevents the race around condition |   |      
+|2.|Clocking block can be declared inside interface, module.   |   |   
+|3.|Clocking block helps the user to write testbenches with higher level of abstraction. |   |  
 |4.|    |    |  
 |5.|    |    |   
 
