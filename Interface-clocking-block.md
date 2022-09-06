@@ -35,7 +35,7 @@ Input  signals are sampling with respect to the clock event. If an input skew is
 
 In Input skew, `#1step` sampled at the end of previous step ie, postponed region. `#0` sampled at the same time as their corresponding clock event ie, Observed Region.  
 
-In Output skew is positive because it refers the time after the clock event. The input #1step will get stable input for previous slots and output #0 driven at stable point in the current time slot.  
+In Output skew is positive because it refers the time after the clock event. The input `#1step` will get stable input for previous slots and output `#0` driven at stable point in the current time slot.  
 
 **Syntax**    
 
