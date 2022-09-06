@@ -59,7 +59,7 @@ Note: You can refer the SystemVerilog scheduling schematic for your reference (T
 
 
 Advantages of Clocking Block  
-
+|:--|:---------------------- | :-------------| 
 |1.|Clocking block prevents the race around condition between testbench and DUT|         
 |2.|Clocking block can be declared inside interface, module|     
 |3.|Clocking block helps the user to write testbenches with higher level of abstraction.|    
