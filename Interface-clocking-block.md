@@ -56,7 +56,15 @@ In Output skew is positive because it refers the time after the clock event. The
 **Output**      
 
 
+Advantages of Clocking Block  
 
+sr. no. |**structure**|**Union**|  
+|:--|:---------------------- | :-------------| 
+|1.|   |   |      
+|2.|   |   |   
+|3.|    |   |  
+|4.|    |    |  
+|5.|    |    |   
 
 
 
