@@ -14,16 +14,19 @@ Signals sampled and driven by the clocking block, from_DUT and to_DUT are the cl
 
 **3. Clocking skew**  
 
-Clocking skew specifies the moment (w.r.t clock edge) at which input and output clocking signals are to be sampled or driven respectively. A skew must be a constant expression and can be specified as a parameter.  
+Clocking skew specifies  with respect to at which input and output clocking signals are to be sampled or driven respectively. A skew must be a constant expression and can be specified as a parameter.   
 
-In the above example, the delay values #1 and #2 are clocking skews.  
+**Input and Output skews**  
 
-**Input and Output skews**
+The default input skew and output skew is declared  like this,  `default input #1step output #0;` .Here default input skew takes #1step delay for getting the stable input for sampling process. After getting the stable output only the sampling the inputs to be done. The output skew takes only #0 delay means that we get the stable output at the current time slot itself.    
+
+![image](https://user-images.githubusercontent.com/110484152/188549973-1030d92b-3525-460f-a83a-eb51cc694689.png)
+
 
 **Syntax**    
 
 `clocking cb @(posedge clk);`  
-`default input #1 output #2;`  
+`default input #1step output #0;`  
 `input  from_Dut;`  
 `output to_Dut;`  
 `endclocking`  
@@ -36,7 +39,7 @@ In the above example, the delay values #1 and #2 are clocking skews.
 `output ;`  
 `endclocking`  
 
-**Output**    
+**Output**      
 
 
 
