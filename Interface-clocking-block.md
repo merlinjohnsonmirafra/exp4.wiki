@@ -1,7 +1,7 @@
 # Clocking Block  
 
-The clocking block is defined that the mechanism to  synchronize sampling and driving of input and output signal with respect to clock event. It is  quite useful to use clocking blocks inside a testbench to avoid race condition in simulation. We can make  timing  explicitly when signals are synchronous to a particular clock. Clocking block can only declared inside a module ,interface.  
-     
+The clocking block is defined that the mechanism to  synchronize sampling and driving of input and output signal with respect to clock event. It is  quite useful to use clocking blocks inside a testbench to avoid race condition in simulation. We can make  timing  explicitly when signals are synchronous to a particular clock. Clocking block can only declared inside a module ,interface. Clocking block only deals with  how the inputs and outputs are sampled and synchronized. Assigning  a value to a variable is done by  module, interface not the clocking block.  
+ 
 ## **Clocking block terminologies**  
 
 **1. Clocking event**    
@@ -35,7 +35,9 @@ Input  signals are sampling with respect to the clock event. If an input skew is
 
 In Input skew, `#1step` sampled at the end of previous step ie, postponed region. `#0` sampled at the same time as their corresponding clock event ie, Observed Region.  
 
-In Output skew is positive because it refers the time after the clock event. The input `#1step` will get stable input for previous slots and output `#0` driven at stable point in the current time slot.  
+In Output skew is positive because it refers the time after the clock event. The input `#1step` will get stable input for previous slots and output `#0` driven at stable point in the current time slot.    
+
+Note: You can refer the SystemVerilog scheduling schematic for your reference (Topic: Processes) to know more about the execution regions.
 
 **Syntax**    
 
@@ -58,13 +60,12 @@ In Output skew is positive because it refers the time after the clock event. The
 
 Advantages of Clocking Block  
 
-sr. no. |**structure**|**Union**|  
-|:--|:---------------------- | :-------------| 
-|1.|Clocking block prevents the race around condition |   |      
+|1.|Clocking block prevents the race around condition between testbench and DUT |   |      
 |2.|Clocking block can be declared inside interface, module.   |   |   
 |3.|Clocking block helps the user to write testbenches with higher level of abstraction. |   |  
-|4.|    |    |  
-|5.|    |    |   
+|4.|Simulation is more faster   |    |  
+|5.|Separating clocking activities of design from its data assignments activities|    |   
+|6.|Save amount of code and and time in |    |   
 
 
 
