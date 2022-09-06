@@ -1,14 +1,19 @@
 # Clocking Block  
 
-The clocking block is defined that the mechanism to  synchronize sampling and driving of input and output signal with respect to clock event. It is  quite useful to use clocking blocks inside a testbench to avoid race condition in simulation. We can make  timing  explicitly when signals are synchronous to a particular clock.    
-
+The clocking block is defined that the mechanism to  synchronize sampling and driving of input and output signal with respect to clock event. It is  quite useful to use clocking blocks inside a testbench to avoid race condition in simulation. We can make  timing  explicitly when signals are synchronous to a particular clock. Clocking block can only declared inside a module ,interface.  
+     
 ## **Clocking block terminologies**  
 
-**1. Clocking event**  
+**1. Clocking event**    
+
+`clocking  clockingblock_name  @(posedge clk);` 
 
 The event specification used to synchronize the clocking block, @(posedge clk) is the clocking event.
 
 **2. Clocking signal**  
+
+`input  from_Dut;`  
+`output to_Dut;`  
 
 Signals sampled and driven by the clocking block, from_DUT and to_DUT are the clocking signals,  
 
@@ -16,12 +21,21 @@ Signals sampled and driven by the clocking block, from_DUT and to_DUT are the cl
 
 Clocking skew specifies  with respect to at which input and output clocking signals are to be sampled or driven respectively. A skew must be a constant expression and can be specified as a parameter.   
 
-**Input and Output skews**  
+**Input and Output skews**   
+   
+`default input #1step output #0;`    
 
 The default input skew and output skew is declared  like this,  `default input #1step output #0;` .Here default input skew takes #1step delay for getting the stable input for sampling process. After getting the stable output only the sampling the inputs to be done. The output skew takes only #0 delay means that we get the stable output at the current time slot itself.    
 
-![image](https://user-images.githubusercontent.com/110484152/188549973-1030d92b-3525-460f-a83a-eb51cc694689.png)
+![image](https://user-images.githubusercontent.com/110484152/188549973-1030d92b-3525-460f-a83a-eb51cc694689.png)  
 
+                                                  Fig 1: Input skew and output skew    
+
+Input  signals are sampling with respect to the clock event. If an input skew is specified then the signal is sampled at skew time units before the clock event. Then the  output signals are driving skew simulation time units after the corresponding clock event. Input  skew is implicitly negative because it happens before the clock.   
+
+In Input skew, `#1step` sampled at the end of previous step ie, postponed region. `#0` sampled at the same time as their corresponding clock event ie, Observed Region.  
+
+In Output skew is positive because it refers the time after the clock event. The input #1step will get stable input for previous slots and output #0 driven at stable point in the current time slot.  
 
 **Syntax**    
 
