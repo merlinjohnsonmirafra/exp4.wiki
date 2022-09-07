@@ -25,13 +25,19 @@ Clocking skew specifies  with respect to at which input and output clocking sign
    
 `default input #1step output #0;`    
 
-The default input skew and output skew is declared  like this,  `default input #1step output #0;` .Here default input skew takes #1step delay for getting the stable input for sampling process. After getting the stable output only the sampling the inputs to be done. The output skew takes only #0 delay means that we get the stable output at the current time slot itself.    
+The default input skew and output skew is declared  like this,  `default input #1step output #0;` .Here default input skew takes #1step delay for getting the stable input for sampling process. After getting the stable output only the sampling the inputs to be done. The output skew takes only #0 delay means that we get the stable output at the current time slot itself.     
 
+The below  figure shows that default input and output skew 
 
+![image](https://user-images.githubusercontent.com/110484152/188798547-897dab18-5cd5-423c-b94d-048be1dc1b92.png)   
+
+                                        Fig 1: default input #1step output #0  
+
+The below figure shows the Input skew and output skew    
 
 ![image](https://user-images.githubusercontent.com/110484152/188549973-1030d92b-3525-460f-a83a-eb51cc694689.png)  
 
-                                                  Fig 1: Input skew and output skew    
+                                         Fig 2: Input skew and output skew    
 
 Input  signals are sampling with respect to the clock event. If an input skew is specified then the signal is sampled at skew time units before the clock event. Then the  output signals are driving skew simulation time units after the corresponding clock event. Input  skew is implicitly negative because it happens before the clock.   
 
