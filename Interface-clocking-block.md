@@ -53,7 +53,17 @@ Note: You can refer the SystemVerilog scheduling schematic for your reference (T
 `default input #1step output #0;`  
 `input  from_Dut;`  
 `output to_Dut;`  
-`endclocking`  
+`endclocking`    
+
+**Timing Regions**    
+
+* Race conditions are caused by mixing design and testbench events during the same time slot.
+* Sytesm verilog introduces division of time slots.  
+
+1. Active Region: Simulation of design code in modules.  
+2.Observed Region: Assertions evaluated their design executes.  
+3.Reactive Region: Execution of testbench.  
+4.Postpone Region: Sampling signals after all design avtivity. 
 
 **Example**  
 
