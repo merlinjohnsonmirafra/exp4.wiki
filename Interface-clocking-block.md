@@ -27,6 +27,8 @@ Clocking skew specifies  with respect to at which input and output clocking sign
 
 The default input skew and output skew is declared  like this,  `default input #1step output #0;` .Here default input skew takes #1step delay for getting the stable input for sampling process. After getting the stable output only the sampling the inputs to be done. The output skew takes only #0 delay means that we get the stable output at the current time slot itself.    
 
+
+
 ![image](https://user-images.githubusercontent.com/110484152/188549973-1030d92b-3525-460f-a83a-eb51cc694689.png)  
 
                                                   Fig 1: Input skew and output skew    
@@ -60,12 +62,14 @@ Note: You can refer the SystemVerilog scheduling schematic for your reference (T
 
 **Advantages of Clocking Block**
   
-1. Clocking block prevents the race around condition between testbench and DUT.         
+1. Clocking block provides  race free condition between testbench and DUT.         
 2. Clocking block can be declared inside interface, module.     
 3. Clocking block helps the user to write testbenches with higher level of abstraction.   
 4. Simulation is more faster.   
 5. Separating clocking activities of design from its data assignments activities.    
-6. Save amount of code and and time in design execution.     
+6. Save amount of code and and time in design execution.       
+7.There is one clock per clocking block    
+
 
 
 
