@@ -58,12 +58,19 @@ Note: You can refer the SystemVerilog scheduling schematic for your reference (T
 **Timing Regions**    
 
 * Race conditions are caused by mixing design and testbench events during the same time slot.
-* Sytesm verilog introduces division of time slots.  
+* System verilog introduces division of time slots.  
 
 1. Active Region: Simulation of design code in modules.  
 2.Observed Region: Assertions evaluated their design executes.  
 3.Reactive Region: Execution of testbench.  
-4.Postpone Region: Sampling signals after all design avtivity. 
+4.Postpone Region: Sampling signals after all design avtivity.   
+
+The below figure shows that timing regions of  system verilog.  
+
+![image](https://user-images.githubusercontent.com/110484152/188817365-8bd23adb-d71c-4050-81db-29ab1416b69a.png)  
+
+                                              Fig 3: Timing Regions clocking block
+
 
 **Example**  
 
@@ -74,6 +81,7 @@ Note: You can refer the SystemVerilog scheduling schematic for your reference (T
 `endclocking`  
 
 **Output**      
+  
 
 
 **Advantages of Clocking Block**
